@@ -1,3 +1,4 @@
 .build/
 PadDeck.app/
 .DS_Store
+dist/
