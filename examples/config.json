@@ -1,0 +1,20 @@
+{
+  "activationKeys": ["fn", "rightCommand"],
+  "zones": { "sideWidth": 0.12, "topHeight": 0.20 },
+  "hud": true,
+  "haptics": true,
+  "shapeThreshold": 0.75,
+  "left":  { "type": "brightness", "sensitivity": 1.0 },
+  "right": { "type": "volume", "sensitivity": 1.0 },
+  "buttons": [
+    { "label": "복사", "action": { "type": "shortcut", "keys": "cmd+c" } },
+    { "label": "붙여넣기", "action": { "type": "shortcut", "keys": "cmd+v" } },
+    { "label": "캡처", "action": { "type": "shortcut", "keys": "ctrl+shift+cmd+4" } }
+  ],
+  "shapes": [
+    { "name": "L", "points": [[0.4, 0.75], [0.4, 0.25], [0.6, 0.25]], "action": { "type": "shortcut", "keys": "ctrl+cmd+q" } },
+    { "name": "circle", "action": { "type": "missionControl" } },
+    { "name": "check", "action": { "type": "shortcut", "keys": "cmd+s" } },
+    { "name": "z", "action": { "type": "shortcut", "keys": "cmd+z" } }
+  ]
+}
